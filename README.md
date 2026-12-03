@@ -1,16 +1,14 @@
-## Hi there 👋
+# Chen Miles | 陈亮
 
-<!--
-**cl920401/cl920401** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Go backend developer building open-source workflows for coding agents and practical local-first tools.
 
-Here are some ideas to get you started:
+做 Go 后端，也做能在日常工作里用起来的 AI 开发工具。
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured projects / 精选项目
+
+| Project | What it does |
+| --- | --- |
+| [Let’s Grunt](https://github.com/cl920401/lets-grunt) | Start with one sentence, agree on scope, review the skeleton independently, and verify the result before handoff. 一句话起步，先定规格、再独立审骨架。 |
+| [Lite-CRMA](https://github.com/cl920401/lite-CRMA) | An offline Android tool for saving customer visits to an Excel workbook. Built as a real Let’s Grunt case study. 离线保存客户拜访记录，也是 Let’s Grunt 的实战案例。 |
+
+[Start with Let’s Grunt](https://github.com/cl920401/lets-grunt#quick-start) · [Gitee 镜像](https://gitee.com/miles_chen) · [Agensi 免费版](https://www.agensi.io/skills/let-s-grunt-spec-driven-coding-workflow)
